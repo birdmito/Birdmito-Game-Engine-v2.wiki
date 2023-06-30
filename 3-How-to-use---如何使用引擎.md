@@ -19,7 +19,8 @@
 
 # 创建Behaviour
 1. 新建someBehaviour.ts文件，主要包含如下结构：
-`import { Behaviour } from "../engine/Behaviour";
+```Javascript
+import { Behaviour } from "../engine/Behaviour";
 
 export class _DemoBehaviour extends Behaviour {
     onStart(): void {
@@ -27,5 +28,6 @@ export class _DemoBehaviour extends Behaviour {
 
     onUpdate(): void {
     }
-}`
+}
+```
   类似于Unity引擎，onStart（）于开始时调用，onUpdate（）于每帧调用。
