@@ -30,4 +30,27 @@ export class _DemoBehaviour extends Behaviour {
     }
 }
 ```
-  类似于Unity引擎，onStart（）于开始时调用，onUpdate（）于每帧调用。
+  类似于Unity引擎，`onStart()`于开始时调用，`onUpdate()`于每帧调用，在相应函数中编辑代码逻辑即可。
+2. 公开需要编辑的变量
+  通过在someBehaviour类为需要公开的成员变量添加`@string()`或`@number()`修饰符实现。例如：
+```
+    @string()
+    someString = "hello world";
+```
+```
+    @number()
+    someNumber = 10;
+```
+3. 在可视化编辑器中为GameObject添加someBehaviour或者在场景的.yaml文件中添加。
+* 在.yaml文件中添加例子：
+```yaml
+id: Root
+behaviours:
+  - type: Transform
+    properties:
+      x: 0
+      y: 0
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+```
